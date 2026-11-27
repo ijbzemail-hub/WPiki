@@ -10,17 +10,27 @@ main{
     text-align: center;
     margin: 0;
 }
+
+.Smartphones{
+    background: linear-gradient(135deg, #119911, #339933, #2067B2, #0077D6);
+    width: 550px;
+    padding: 0;
+    margin: 0;
+}
 .WPiki{
     font-family: "Roboto", sans-serif;
     font-weight: 300;
     font-style: normal;
     font-size: 50px;
-    color: #2afa0e;
+    color: #2AFA0E;
     text-decoration: none;
     margin: 0;
 
     display: flex;
     flex-direction: row;
+}
+.WPiki:hover{
+    color: #093203;
 }
 .WPSearch{
     width: 365px;
@@ -39,24 +49,34 @@ main{
     opacity: 1;
     display: none;
 }
-.WPSearch::placeholder:hover{
-    color: #004400;
+input:focus::placeholder{
+    color: transparent;
 }
-
 .SwitchLanguage > img{
     width: 370px;
     padding: 10px 0px 0px 0px;
     border-radius: 25px;
     border-color: #004400;
 }
-
-.Smartphones{
-    background: linear-gradient(135deg, #119911, #339933, #2067B2, #0077D6);
-    width: 550px;
-    padding: 0;
-    margin: 0;
+.ListLanguages{
+    margin: -190px 30px 0px 0px;
 }
-
+.Language{
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: #FF0000;
+    text-decoration: none;
+    margin: -3px;
+}
+.linkLanguage{
+    color: #FF0000;
+    text-decoration: none;
+    margin: -3px;
+}
+.linkLanguage:hover{
+    color: #124191;
+}
 /* NOKIA */
 .wordNOKIA{
     font-family: "Russo One", sans-serif;
@@ -65,8 +85,13 @@ main{
     font-size: 30px;
     color: #124191;
     text-decoration: none;
-    margin: -25px 0px 5px 0px;
+    margin: 93px 0px 5px 0px;
 }
+.wordNOKIA:hover{
+    color: #FF0000;
+    font-size: 35px;
+}
+
 .NOKIA{
     font-family: "Isometra", serif;
     font-weight: 400;
@@ -76,12 +101,18 @@ main{
     text-decoration: none;
     margin: 0;
 }
+
 .linkNOKIA{
-    color: #124191;
+    color: #0C1E98;
     text-decoration: none;
 }
 .linkNOKIA:hover{
-    color: #FF0000;
+    color: #BB1D1D;
+    font-size: 20px;
+}
+.linkNOKIA:visited{
+    color: #003300;
+    font-size: 20px;
 }
 
 .SpecialNOKIA{
@@ -97,9 +128,13 @@ main{
     margin: 0px 0px 0px 0px;
 }
 .linkSpecialNOKIA:hover{
-    color: #42ff04;
+    color: #00FF00;
+    font-size: 20px;
 }
-
+.linkSpecialNOKIA:visited{
+    color: #003300;
+    font-size: 20px;
+}
 
 /* Microsoft */
 .wordMicrosoft{
@@ -113,6 +148,11 @@ main{
     color: transparent;
     text-decoration: none;
     margin: 35px 0px 5px 0px;
+}
+.wordMicrosoft:hover{
+    color: #000;
+    background: none;
+    font-size: 35px;
 }
 .Microsoft{
     font-family: "Isometra", serif;
@@ -128,7 +168,15 @@ main{
 .linkMicrosoft:hover{
     background: linear-gradient(45deg, #FF0000, #dd1a1a, #d51c1c, #00FF00, #0000FF, #FFFF00, #fdfd15, #cfbf11);
     -webkit-backface-visibility: text;
+    background-clip: text;
+    color: transparent;
+    font-size: 20px;
 }
+.linkMicrosoft:visited{
+    color: #004400;
+    font-size: 20px;
+}
+
 .SpecialMicrosoft{
     font-size: 23px;
     color: #00FFD0;
@@ -140,13 +188,17 @@ main{
 }
 .linkSpecialMicrosoft:hover{
     color: #42ff04;
+    font-size: 20px;
+}
+.linkSpecialMicrosoft:visited{
+    color: #004400;
+    font-size: 20px;
 }
 
-
-/* end/creators */
+/* Creators_this_is_site */
 .end{
     background-color: #0077D6;
-    width: 380px;
+    width: 100%;
     height: 120px;
     margin: 0px 0px 0px 0px;
 
@@ -169,4 +221,5 @@ main{
 .develop:hover{
     background-color: #339933;
     color: #2afa0e;
+    font-size: 20px;
 }
